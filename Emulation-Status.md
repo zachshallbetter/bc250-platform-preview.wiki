@@ -1,0 +1,3 @@
+The public preview ships a synthetic power and fan model. Its `ready` event marks the end of the modeled sequence. Stock PSP loader execution, memory training, x86 boot, and GPU initialization are separate research milestones.
+
+See the [simulation notes](https://github.com/zachshallbetter/bc250-platform-preview/blob/main/docs/SIMULATION.md) for the three scenarios and how to compare their trace hashes.
