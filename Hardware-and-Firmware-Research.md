@@ -1,0 +1,3 @@
+If you share a board observation, record the board revision, BIOS version if available, whether you used a cold or warm boot, and what you actually measured. Include the tool version, input provenance, and enough context for someone else to understand the result.
+
+Use reviewed summaries or hashes for firmware and capture evidence. Post open questions in [Discussions](https://github.com/zachshallbetter/bc250-platform-preview/discussions).
