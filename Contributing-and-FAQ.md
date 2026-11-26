@@ -1,0 +1,3 @@
+You can contribute without a board. Try a scenario, improve a fixture or its documentation, or report a reproducible problem with the command, expected result, and actual result.
+
+Start with [Contributing](https://github.com/zachshallbetter/bc250-platform-preview/blob/main/CONTRIBUTING.md). Use [Discussions](https://github.com/zachshallbetter/bc250-platform-preview/discussions) for questions and [Issues](https://github.com/zachshallbetter/bc250-platform-preview/issues) for reproducible bugs. Use the [private reporting instructions](https://github.com/zachshallbetter/bc250-platform-preview/blob/main/SECURITY.md) for potential vulnerabilities.
